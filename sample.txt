@@ -1,0 +1,10 @@
+
+Python is a high-level programming language.
+
+Python supports object-oriented programming.
+
+A constructor is a special method used to initialize objects in a class.
+
+The __init__() method is commonly used as a constructor in Python.
+
+Python supports inheritance, polymorphism and encapsulation.
